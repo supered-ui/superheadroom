@@ -190,7 +190,7 @@ reports = [
 ]
 # Binary spreadsheet ingestion (.xlsx / .xls -> tabular text)
 spreadsheet = [
-    "openpyxl>=3.1.0",      # .xlsx
+    "openpyxl>=3.1.5",      # .xlsx
     "xlrd>=2.0.1",          # legacy .xls
 ]
 # OpenTelemetry metrics export
@@ -288,7 +288,7 @@ dev = [
     "sqlite-vec>=0.1.6",
     "sentence-transformers>=2.2.0,<6.0",
     "numpy>=1.24.0",
-    "openpyxl>=3.1.0",  # exercises spreadsheet_ingest (.xlsx) in the test suite
+    "openpyxl>=3.1.5",  # exercises spreadsheet_ingest (.xlsx) in the test suite
     "respx>=0.20.0",    # HTTP mock transport for passthrough handler tests
 ]
 # All optional dependencies (everything you need).
