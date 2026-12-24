@@ -138,7 +138,7 @@ vector = [
 # Qdrant + Neo4j memory backend helpers
 memory-stack = [
     "mem0ai>=2.0.0,<3.0",
-    "qdrant-client>=1.9.0,<2.0",
+    "qdrant-client>=1.20.1,<2.0",
     "neo4j>=5.20.0,<7.0",
 ]
 # Apple-Silicon GPU (MPS) offload for the memory embedder. Opt in at runtime with
