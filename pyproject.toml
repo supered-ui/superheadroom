@@ -48,7 +48,7 @@ classifiers = [
 dependencies = [
     # Core: lightweight compression (SmartCrusher, ContentRouter, CCR, TOIN)
     "tiktoken>=0.5.0",            # Tokenizer for all compressors
-    "pydantic>=2.0.0",            # Config and data models
+    "pydantic>=2.14.4",            # Config and data models
     # litellm's own metadata pins requires-python <3.14, and headroom only uses it for
     # model registry / pricing / non-core providers — all lazily imported and
     # ImportError-guarded. Marking it 3.14-optional lets headroom install on Python 3.14
